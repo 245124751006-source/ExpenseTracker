@@ -1,0 +1,59 @@
+# Track EveryDay® — Machine Readable Interface & Project Documentation
+
+> Track EveryDay® is a liquid expense tracker, automated savings vault, and financial guardrails application built with Node.js, Express, SQLite, and vanilla modern web technologies.
+
+## Core Capabilities
+- **Expense & Income Tracking**: Record cash, UPI, and Card transactions with auto-categorization.
+- **Budget Guardrails**: Automated alerts and notifications based on standard Indian household budget allocation percentiles.
+- **Savings & Rollover Vault**:
+  - Automatic month-end leftover sweeps from unspent salary balances.
+  - Piggy bank spare-change deposits.
+  - Multi-asset investment portfolio tracking (Mutual Funds, Stocks, Gold, Real Estate, FD).
+  - Unlinked category budget overrun recording.
+- **Simulated Webhook Payments**: Instant simulation of UPI and Card payment gateway callbacks.
+- **Interactive UI**: Fluid glassmorphism theme, Space Grotesk & Inter typography, rolling digit counters, and interactive ambient canvas.
+
+## API Endpoints
+- `POST /api/auth/register`: Create user account (`name`, `email`, `password`)
+- `POST /api/auth/login`: Authenticate and receive JWT token (`email`, `password`)
+- `GET /api/auth/me`: Current session details (Bearer token required)
+- `GET /api/transactions`: Retrieve categorized transactions
+- `POST /api/transactions`: Create transaction (`amount`, `type`, `category_id`, `method`, `date`, `note`)
+- `GET /api/categories`: Retrieve system budget categories with icons and colors
+- `GET /api/summary`: Retrieve monthly aggregated spend, salary, leftover, and budget limits
+- `POST /api/payments/upi/pay`: Simulate UPI callback payment
+- `POST /api/payments/card/pay`: Simulate Card callback payment
+- `GET /api/savings`: Retrieve all savings vault records and summary statistics
+- `POST /api/savings`: Deposit salary-deducted savings
+- `POST /api/savings/sweep`: Trigger month-end leftover balance sweep
+- `DELETE /api/savings/:id`: Delete a savings record
+- `GET /api/investments`: Retrieve portfolio assets
+- `POST /api/investments`: Add investment instrument
+- `DELETE /api/investments/:id`: Remove investment
+- `GET /api/piggybank`: Retrieve piggy bank deposits
+- `POST /api/piggybank`: Deposit into piggy bank
+- `DELETE /api/piggybank/:id`: Remove piggy bank record
+- `GET /api/bills`: Retrieve active subscriptions and recurring bills
+- `POST /api/bills`: Add recurring subscription
+- `GET /api/notifications`: Retrieve budget alerts and system notifications
+
+## URL Structure
+- `/`: Home landing page
+- `/dashboard`: Primary financial overview and charts
+- `/transactions`: Ledger with date filtering
+- `/savings`: Savings & Rollover Vault
+- `/subscriptions`: Recurring bills manager
+- `/alerts`: Budget guardrail alerts
+- `/counter-demo`: Spring-physics rolling counter showcase
+- `/login`: User authentication
+- `/signup`: Account registration
+- `/404`: Custom error page
+
+## Architecture & Technology Stack
+- **Backend**: Node.js, Express.js 5.x
+- **Database**: SQLite3 (`database.sqlite`)
+- **Authentication**: JWT (24-hour expiration) with bcryptjs hashing
+- **Frontend**: HTML5 Semantic markup, Modern CSS3 with Custom Properties, Vanilla JavaScript SPA
+- **Visuals**: Chart.js, HTML5 Canvas 2D ambient aurora renderer
+- **Currency**: Indian Rupee (₹) with Indian digit grouping
+

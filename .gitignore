@@ -1,0 +1,25 @@
+# Dependencies & Runtime
+node_modules/
+database.sqlite
+.env
+.DS_Store
+*.log
+
+# Editor & Agent Tooling (unrelated to project)
+.agent/
+.agents/
+.gemini/
+.gsd/
+.vscode/
+adapters/
+GSD-STYLE.md
+PROJECT_RULES.md
+VERSION
+model_capabilities.yaml
+
+# Unused skill demo assets & framework scripts
+assets/
+public/assets/
+scripts/search_repo.*
+scripts/setup_search.*
+scripts/validate-*

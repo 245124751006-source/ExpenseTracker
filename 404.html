@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 — Page Not Found | Track EveryDay®</title>
+    <meta name="description" content="The page you requested could not be found. Return to Track EveryDay® to manage your expenses and liquid savings vault.">
+    <meta name="theme-color" content="#111111">
+
+    <!-- Canonical Tag -->
+    <link rel="canonical" href="https://trackeveryday.in/404">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="alternate icon" href="/favicon.ico">
+
+    <!-- Open Graph / Twitter Card -->
+    <meta property="og:title" content="404 — Page Not Found | Track EveryDay®">
+    <meta property="og:description" content="The page you requested could not be found. Return to Track EveryDay® to manage your expenses and liquid savings vault.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://trackeveryday.in/404">
+    <meta property="og:image" content="https://trackeveryday.in/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="404 — Page Not Found | Track EveryDay®">
+    <meta name="twitter:description" content="The page you requested could not be found. Return to Track EveryDay® to manage your expenses and liquid savings vault.">
+    <meta name="twitter:image" content="https://trackeveryday.in/og-image.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <style>
+        .error-page-container {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            background: #111111;
+            color: #f4f4f4;
+            position: relative;
+            overflow: hidden;
+        }
+        .error-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 4rem 1.5rem;
+            z-index: 2;
+        }
+        .error-code {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: clamp(5rem, 15vw, 10rem);
+            font-weight: 700;
+            line-height: 0.9;
+            letter-spacing: -0.05em;
+            background: linear-gradient(135deg, #34d399 0%, #10b981 50%, #059669 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+        }
+        .error-card {
+            max-width: 520px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            padding: 2.5rem;
+            backdrop-filter: blur(16px);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+        }
+        .error-title {
+            font-size: clamp(1.5rem, 3vw, 2rem);
+            color: #ffffff;
+            margin-bottom: 0.75rem;
+        }
+        .error-desc {
+            font-size: 0.95rem;
+            color: #a3a3a3;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+        }
+        .error-actions {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .error-footer {
+            padding: 1.5rem;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #6b6b6b;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            z-index: 2;
+        }
+        .error-footer a {
+            color: #34d399;
+            text-decoration: none;
+        }
+        .error-footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="error-page-container">
+        <!-- Top Nav -->
+        <nav class="nav-bar" style="background: transparent; border-bottom: 1px solid rgba(255, 255, 255, 0.06);">
+            <a href="/" class="brand" style="color: #f4f4f4;">Track EveryDay<sup>®</sup></a>
+            <div class="user-info">
+                <a href="/" class="btn btn-outline btn-sm" style="color: #f4f4f4; border-color: rgba(255,255,255,0.2);">Return Home</a>
+            </div>
+        </nav>
+
+        <!-- Main 404 Section -->
+        <div class="error-content">
+            <div class="error-code">404</div>
+            <div class="error-card">
+                <nav class="breadcrumbs" aria-label="Breadcrumb" style="margin-bottom: 1.5rem;">
+                    <ol class="breadcrumb-list" style="justify-content: center;">
+                        <li class="breadcrumb-item"><a href="/" class="breadcrumb-link" style="color: #a3a3a3;">Home</a></li>
+                        <li class="breadcrumb-separator" aria-hidden="true" style="color: #555;">/</li>
+                        <li class="breadcrumb-item active" aria-current="page" style="color: #fff;">404 Not Found</li>
+                    </ol>
+                </nav>
+                <h1 class="error-title">Page Not Found</h1>
+                <p class="error-desc">
+                    The liquidity route or page you are trying to access doesn't exist or has moved. Your account balances and savings records are completely safe.
+                </p>
+                <div class="error-actions">
+                    <a href="/" class="btn btn-primary" style="background: #10b981; color: #111111; border: none; font-weight: 600;">
+                        Go to Dashboard
+                    </a>
+                    <a href="tel:+918001234567" class="btn btn-outline" style="color: #ffffff; border-color: rgba(255,255,255,0.2);">
+                        Contact Support
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="error-footer">
+            <p>© <span id="copyright-year">2026</span> Track EveryDay®. Need help? Reach our team at <a href="mailto:support@trackeveryday.in">support@trackeveryday.in</a> or call <a href="tel:+918001234567">+91 800 123 4567</a>.</p>
+        </footer>
+    </div>
+    <script>
+        document.getElementById('copyright-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
